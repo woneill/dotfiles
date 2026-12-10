@@ -20,7 +20,7 @@ node = { version = "26.13.1", os = ["macos"] }
 "pipx:poetry" = "2.5.3"
 "pypi:pipenv" = "2026.12.6"
 "pypi:virtualenv" = "21.15.14"
-python = "3.15.2"
+python = "3.15.3"
 talhelper = "3.1.17"
 talosctl = "1.14.7"
 terraform = "1.17.3"
