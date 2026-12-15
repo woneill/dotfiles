@@ -13,7 +13,10 @@
 encryption = "age"
 [age]
   identity = "{{ $age_identity }}"
-  recipients = [{{ (onepasswordItemFields "AGE encryption keys" "" .home_vault).Recipient.value | quote}}, {{ (onepasswordItemFields "AGE encryption keys" "" .work_vault).Recipient.value | quote}}]
+  recipients = [
+    {{ (onepasswordItemFields "AGE encryption keys" "" $home_vault).Recipient.value | trim | quote }},
+    {{ (onepasswordItemFields "AGE encryption keys" "" $work_vault).Recipient.value | trim | quote }},
+  ]
 {{ end -}}
 
 [data]

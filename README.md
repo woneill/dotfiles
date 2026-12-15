@@ -29,9 +29,16 @@ No pre-requisites
 ## Usage
 
 ### Initial installation
+
+Before running `chezmoi init`, place your private age identity in `~/.config/age/keys.txt`. If that file is missing, chezmoi generates its config without age settings. When the file exists, init looks up the public recipients in the `AGE encryption keys` item in both the home and work 1Password vaults, so make sure the 1Password CLI can access both vaults.
+
 ```
 chezmoi init --apply --verbose https://github.com/woneill/dotfiles.git
 ```
+
+### Refresh the chezmoi config
+
+Run `chezmoi init` to regenerate the local config after creating `keys.txt`, changing the template, or updating either recipient in 1Password. `chezmoi apply` alone does not refresh the config. Use `chezmoi init --apply` to refresh it and then apply your dotfiles.
 
 ### Update from repo
 ```
