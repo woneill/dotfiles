@@ -1,7 +1,6 @@
 {{ if eq .chezmoi.os "darwin" -}}
 tap "aws/tap", trusted: true
 tap "filippo.io/age", "https://filippo.io/age", trusted: true
-tap "fwdcloudsec/granted", trusted: true
 tap "localstack/tap", trusted: true
 tap "microsoft/git", trusted: true
 tap "robscott/tap", trusted: true
@@ -27,7 +26,7 @@ brew "dockutil"
 brew "entr"
 brew "freetype"
 brew "fontconfig"
-brew "fwdcloudsec/granted/granted", trusted: true
+brew "granted"
 brew "ghorg"
 brew "gettext"
 brew "git"

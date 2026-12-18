@@ -4,3 +4,4 @@ SAVEHIST=1000
 setopt appendhistory histnostore histreduceblanks incappendhistory
 setopt autocd notify
 bindkey -v
+typeset -U fpath
