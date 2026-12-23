@@ -2,7 +2,7 @@
 1password = "2.42.0"
 actionlint = "1.7.12"
 atuin = "18.29.0"
-aws-sam = { version = "1.175.0", symlink_bins = "true" }
+aws-sam = { version = "1.176.0", symlink_bins = "true" }
 bun = "1.5.0"
 container-structure-test = "1.22.1"
 fnox = "1.54.0"
