@@ -10,8 +10,8 @@
   url: "https://github.com/mislav/gh-cp.git"
   refreshPeriod: "168h"
 {{ if eq (get .chezmoi.osRelease "id" | default "") "qts" -}}
-{{ $chezmoiVersion := "2.74.0" }}
-{{ $miseVersion := "2026.11.4" }}
+{{ $chezmoiVersion := "2.75.0" }}
+{{ $miseVersion := "2026.12.19" }}
 {{ $unisonVersion := "2.54.0" }}
 # Use musl/static builds to avoid depending on QTS's older glibc.
 "bin/chezmoi":
