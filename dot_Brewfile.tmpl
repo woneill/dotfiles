@@ -6,16 +6,10 @@ tap "microsoft/git", trusted: true
 tap "robscott/tap", trusted: true
 brew "age"
 brew "arping"
-{{ if eq .category "work" -}}
-brew "aws/tap/eks-node-viewer"
-{{ end -}}
 brew "ca-certificates"
 brew "xz"
 brew "awscli"
 brew "p7zip"
-{{ if eq .category "work" -}}
-brew "cfn-lint"
-{{ end -}}
 brew "chart-testing"
 brew "chezmoi"
 brew "cloud-provider-kind"
@@ -54,9 +48,6 @@ brew "sops"
 brew "starship"
 brew "stern"
 brew "syncthing", restart_service: :changed
-{{ if eq .category "work" -}}
-brew "temporal"
-{{ end -}}
 brew "the_silver_searcher"
 brew "trash"
 brew "tree"
@@ -73,6 +64,11 @@ brew "hugo"
 brew "piknik"{{ if eq .piknik_role "server" "hybrid" }}, restart_service: :changed{{ end }}
 brew "yt-dlp"
 {{ end -}}
+{{ if eq .category "work" -}}
+brew "aws/tap/eks-node-viewer"
+brew "cfn-lint"
+brew "temporal"
+{{ end -}}
 cask "1password"
 cask "adobe-acrobat-reader"
 cask "alfred"
@@ -86,18 +82,11 @@ cask "font-meslo-for-powerlevel10k"
 cask "ghostty"
 cask "google-chrome"
 cask "google-drive"
-{{ if eq .category "work" -}}
-cask "linear"
-cask "meetingbar"
-{{ end -}}
 cask "notion"
 cask "plexamp"
 cask "raindropio"
 cask "rancher"
 cask "rectangle"
-{{ if eq .category "work" -}}
-cask "session-manager-plugin"
-{{ end -}}
 cask "slack"
 cask "spotify"
 cask "tailscale-app"
@@ -115,5 +104,11 @@ cask "raspberry-pi-imager"
 cask "steam"
 cask "visual-studio-code"
 cask "vlc"
+{{ end -}}
+{{ if eq .category "work" -}}
+cask "linear"
+cask "meetingbar"
+cask "session-manager-plugin"
+cask "elgato-stream-deck"
 {{ end -}}
 {{ end -}}
