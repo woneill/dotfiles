@@ -1,6 +1,6 @@
 [tools]
 1password = "2.42.0"
-arbitre = "3.2.0"
+arbitre = "3.3.0"
 atuin = "18.30.1"
 aws-sam = { version = "1.176.0", symlink_bins = "true" }
 bun = "1.5.0"
